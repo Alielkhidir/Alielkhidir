@@ -11,29 +11,23 @@
 
 ## About
 
-I'm working toward an entry-level SOC analyst role, focused on threat detection, log analysis, and incident response. I hold ISC2 CC and the Google and IBM cybersecurity professional certificates, and I'm preparing for CompTIA Security+.
+I'm working toward an entry-level SOC analyst role, focused on threat detection, log analysis, and incident response. I hold ISC2 CC and the Google and IBM cybersecurity professional certificates, and I'm preparing for CompTIA Security+. I publish my labs here to show how I think and learn.
 
-Before cybersecurity, I built and ran my own trading business, which taught me to work independently and stay accountable without supervision.
-
-I publish my labs here to show how I think and learn.
 
 ## Featured Projects
 
 ### Home Lab
 
-A VirtualBox lab for practicing detection and response: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Every step is documented with annotated screenshots, mistakes included. Stage 1 is complete; Sysmon telemetry is in progress.
-
-**Self-built** · Wazuh, Sysmon, VirtualBox, Windows 11, Ubuntu
+A home lab for practicing detection and response, built and documented step by step, mistakes included.
 
 **[Open the Home Lab repository →](https://github.com/Alielkhidir/home-lab)**
 
 ### Training Labs
 
-Guided labs from learning platforms, written up in my own words. Currently the IBM Cybersecurity Analyst program (Windows and Linux administration, network security, pentest planning, incident response, and a breach case study). More platforms to come.
-
-**Guided** · IBM Cybersecurity Analyst Professional Certificate
+Guided labs from learning platforms, written up in my own words.
 
 **[Open the Training Labs repository →](https://github.com/Alielkhidir/training-labs)**
+
 
 ## Certifications
 
