@@ -11,17 +11,17 @@
 
 ## About
 
-I'm working toward an entry-level SOC analyst role, with a focus on threat detection, log analysis, and incident response. I'm ISC2 CC certified and hold the Google Cybersecurity and IBM Cybersecurity Analyst professional certificates.
+I'm working toward an entry-level SOC analyst role, focused on threat detection, log analysis, and incident response. I hold ISC2 CC and the Google and IBM cybersecurity professional certificates, and I'm preparing for CompTIA Security+.
 
 Before cybersecurity, I built and ran my own trading business, which taught me to work independently and stay accountable without supervision.
 
-I publish my labs here to show how I think and learn. I'm open to entry-level SOC and security analyst roles.
+I publish my labs here to show how I think and learn.
 
 ## Featured Projects
 
 ### Home Lab
 
-A home lab in VirtualBox for practicing detection and response: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Controlled attack tests are planned. Every step is documented with annotated screenshots, including the mistakes. Stage 1 (environment setup) is complete. Sysmon telemetry is in progress.
+A VirtualBox lab for practicing detection and response: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Every step is documented with annotated screenshots, mistakes included. Stage 1 is complete; Sysmon telemetry is in progress.
 
 **Self-built** · Wazuh, Sysmon, VirtualBox, Windows 11, Ubuntu
 
@@ -29,11 +29,12 @@ A home lab in VirtualBox for practicing detection and response: a Wazuh server o
 
 ### Training Labs
 
-Guided labs from learning platforms, written up in my own words. Currently the IBM Cybersecurity Analyst program: Windows and Linux administration, network and firewall security, pentest planning, incident response, and the Equifax breach case study. More platforms will be added over time.
+Guided labs from learning platforms, written up in my own words. Currently the IBM Cybersecurity Analyst program (Windows and Linux administration, network security, pentest planning, incident response, and a breach case study). More platforms to come.
 
 **Guided** · IBM Cybersecurity Analyst Professional Certificate
 
 **[Open the Training Labs repository →](https://github.com/Alielkhidir/training-labs)**
+
 ## Certifications
 
 | Certification | Issuer | Date | Verify |
@@ -62,10 +63,10 @@ Guided labs from learning platforms, written up in my own words. Currently the I
 
 | Area | Tools and topics |
 |---|---|
-| Detection & analysis | Wazuh (home lab), Sysmon (installed), Windows Event Logs, log analysis, alert triage |
+| Detection & analysis | Wazuh, Sysmon, Windows Event Logs, log analysis, alert triage |
 | Network | Wireshark, Nmap, TCP/IP, DNS, DHCP |
 | Systems | Linux, Kali Linux, Windows, VirtualBox |
 | Security testing | Burp Suite, TryHackMe, CTFs |
 | Scripting & tools | Python (basic), Bash, Git, GitHub, VS Code |
 
-**Currently learning:** CompTIA Security+, Splunk, Microsoft Sentinel
+**Now:** Home Lab stage 2 (Sysmon telemetry) · studying for CompTIA Security+ · learning Splunk and Microsoft Sentinel
