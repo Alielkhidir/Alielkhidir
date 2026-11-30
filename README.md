@@ -19,18 +19,21 @@ I publish my labs here to show how I think and learn. I'm open to entry-level SO
 
 ## Featured Projects
 
-### Wazuh SOC Home Lab
+### Home Lab
 
-A SIEM home lab in VirtualBox: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Every step is documented with annotated screenshots, including the mistakes. Stage 1 (environment setup) is complete. Sysmon telemetry is in progress.
+A home lab in VirtualBox for practicing detection and response: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Controlled attack tests are planned. Every step is documented with annotated screenshots, including the mistakes. Stage 1 (environment setup) is complete. Sysmon telemetry is in progress.
 
-**[Open the Home Lab repository →](https://github.com/Alielkhidir/wazuh-soc-home-lab)**
+**Self-built** · Wazuh, Sysmon, VirtualBox, Windows 11, Ubuntu
 
-### SOC Labs
+**[Open the Home Lab repository →](https://github.com/Alielkhidir/home-lab)**
 
-A growing collection of hands-on labs, investigation notes, incident reports, and detection rule templates. I add to it every time I finish a new lab.
+### Training Labs
 
-<a href="https://github.com/Alielkhidir/SOC-Labs"><img src="badges/soc-labs.png" alt="Open the SOC Labs repository" height="40"></a>
+Guided labs from learning platforms, written up in my own words. Currently the IBM Cybersecurity Analyst program: Windows and Linux administration, network and firewall security, pentest planning, incident response, and the Equifax breach case study. More platforms will be added over time.
 
+**Guided** · IBM Cybersecurity Analyst Professional Certificate
+
+**[Open the Training Labs repository →](https://github.com/Alielkhidir/training-labs)**
 ## Certifications
 
 | Certification | Issuer | Date | Verify |
