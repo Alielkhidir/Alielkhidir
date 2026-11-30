@@ -11,28 +11,25 @@
 
 ## About
 
-Junior SOC analyst focused on threat detection, log analysis, and incident response. I'm ISC2 CC certified and hold the Google Cybersecurity and IBM Cybersecurity Analyst professional certificates.
+I'm working toward an entry-level SOC analyst role, with a focus on threat detection, log analysis, and incident response. I'm ISC2 CC certified and hold the Google Cybersecurity and IBM Cybersecurity Analyst professional certificates.
 
 Before cybersecurity, I built and ran my own trading business, which taught me to work independently and stay accountable without supervision.
 
-I publish my labs here to show how I think and learn. I'm open to entry-level SOC and security analyst roles, remote included.
+I publish my labs here to show how I think and learn. I'm open to entry-level SOC and security analyst roles.
 
-## Featured Project: SOC Labs
+## Featured Projects
+
+### Wazuh SOC Home Lab
+
+A SIEM home lab in VirtualBox: a Wazuh server on Ubuntu, a Windows 11 endpoint with the Wazuh agent, and Sysmon. Every step is documented with annotated screenshots, including the mistakes. Stage 1 (environment setup) is complete. Sysmon telemetry is in progress.
+
+**[Open the Home Lab repository →](https://github.com/Alielkhidir/wazuh-soc-home-lab)**
+
+### SOC Labs
 
 A growing collection of hands-on labs, investigation notes, incident reports, and detection rule templates. I add to it every time I finish a new lab.
 
 <a href="https://github.com/Alielkhidir/SOC-Labs"><img src="badges/soc-labs.png" alt="Open the SOC Labs repository" height="40"></a>
-
-<!--
-Optional: delete the opening and closing comment lines to show your latest labs here,
-after replacing the example row with a real lab.
-
-### Latest Labs
-
-| Lab | Tools | What I practiced |
-|---|---|---|
-| [Lab title](https://github.com/Alielkhidir/SOC-Labs/tree/main/FOLDER) | Splunk | One-line summary |
--->
 
 ## Certifications
 
@@ -62,9 +59,9 @@ after replacing the example row with a real lab.
 
 | Area | Tools and topics |
 |---|---|
-| Detection & analysis | Splunk, Microsoft Sentinel, Windows Event Logs, log analysis, alert triage |
+| Detection & analysis | Wazuh (home lab), Sysmon (installed), Windows Event Logs, log analysis, alert triage |
 | Network | Wireshark, Nmap, TCP/IP, DNS, DHCP |
-| Systems | Linux, Kali Linux, Windows |
+| Systems | Linux, Kali Linux, Windows, VirtualBox |
 | Security testing | Burp Suite, TryHackMe, CTFs |
 | Scripting & tools | Python (basic), Bash, Git, GitHub, VS Code |
 
