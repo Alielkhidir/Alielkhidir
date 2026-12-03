@@ -63,4 +63,4 @@ Guided labs from learning platforms, written up in my own words.
 | Security testing | Burp Suite, TryHackMe, CTFs |
 | Scripting & tools | Python (basic), Bash, Git, GitHub, VS Code |
 
-**Now:** Home Lab stage 2 (Sysmon telemetry) · studying for CompTIA Security+ · learning Splunk and Microsoft Sentinel
+**Now:** building out the Home Lab · studying for CompTIA Security+ · learning Splunk and Microsoft Sentinel
